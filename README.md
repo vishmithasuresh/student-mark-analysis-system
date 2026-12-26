@@ -1,1 +1,0 @@
-# student-mark-analysis-system
